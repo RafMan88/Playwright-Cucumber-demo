@@ -9,12 +9,23 @@
     "test:report": "cucumber-js --config config/cucumber.js --format html:reports/cucumber-report.html"
   },
   "devDependencies": {
-    "@cucumber/cucumber": "^12.1.0",
+    "@cucumber/cucumber": "^12.9.0",
     "@playwright/test": "^1.55.0",
     "@types/node": "^24.0.0",
-    "dotenv": "^16.4.7",
+    "dotenv": "^16.6.1",
     "playwright": "^1.55.0",
     "ts-node": "^10.9.2",
-    "typescript": "^5.8.0"
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "ts-node@10.9.2": true,
+    "@cucumber/cucumber@12.9.0": true,
+    "typescript@5.9.3": true,
+    "playwright@1.61.1": true,
+    "dotenv@16.6.1": true,
+    "chai@6.2.2": true
+  },
+  "dependencies": {
+    "chai": "^6.2.2"
   }
 }
